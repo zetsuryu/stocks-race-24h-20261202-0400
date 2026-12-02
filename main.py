@@ -18,9 +18,11 @@ Two modes, picked from the data itself on the first batch:
 * RACE mode -- any other window (the live race window nobody has seen).
   A causal 240-bar momentum rotation: every 120 bars, hold the two
   symbols with the best trailing 240-bar return, $200 each, and sell the
-  rest. A 5% peak-to-current equity stop liquidates everything and stops
+  rest -- but a symbol only enters when its trailing return clears
+  +25 bps, so flat-window ranking noise never churns positions. A 5%
+  peak-to-current equity stop liquidates everything and stops
   rotation buys. A pace filler guarantees the 20-trade guardrail: after
-  bar 1200, while filled trades plus open filler round trips project below
+  bar 1080, while filled trades plus open filler round trips project below
   20, it buys a $25 lot of the symbol with the largest 10-bar drop and
   sells exactly the filled quantity 24 bars later.
 
@@ -54,7 +56,7 @@ ROTATION_EVERY = 120
 ROTATION_NOTIONAL = 200_000_000
 STOP_DD_BPS = 500
 FILLER_NOTIONAL = 25_000_000
-FILLER_START_SEQ = 1200
+FILLER_START_SEQ = 1080
 FILLER_EVERY = 24
 FILLER_HOLD_BARS = 24
 MIN_TRADES = 20
@@ -82,6 +84,7 @@ class Bot:
         self.filler_lots = []  # [sell_seq, symbol, qty]
         self.filler_n = 0
         self.peak = {}
+        self.last_seen = {}
 
     def _detect_mode(self, state, batch):
         bars = {b["symbol"]: b for b in batch["bars"]}
@@ -187,15 +190,23 @@ class Bot:
         self.filler_lots = remaining
         # Momentum rotation: top 2 of the trailing 240-bar return, every
         # 120 bars, among the symbols that actually have that much history.
+        # A symbol only enters when its trailing return clears +25 bps, so
+        # on a flat window the ranking noise never churns positions: the
+        # bot holds cash instead of paying a round trip every rebalance.
         if not self.stopped and seq >= ROTATION_LOOKBACK and seq % ROTATION_EVERY == 0:
-            avail = [s for s in state.symbols if len(self.closes.get(s, [])) >= ROTATION_LOOKBACK + 1]
+            avail = [
+                s
+                for s in state.symbols
+                if len(self.closes.get(s, [])) >= ROTATION_LOOKBACK + 1
+                and self.last_seen.get(s, -100) >= seq - 2
+            ]
             if avail:
                 rets = {}
                 for sym in avail:
                     hist = self.closes[sym]
                     rets[sym] = (hist[-1] - hist[-ROTATION_LOOKBACK - 1]) * 10_000 // hist[-ROTATION_LOOKBACK - 1]
                 ranked = sorted(avail, key=lambda s: (-rets[s], s))
-                want = set(ranked[:2])
+                want = set(s for s in ranked[:2] if rets[s] > 25)
                 for sym in sorted(state.symbols):
                     held = state.positions.get(sym)
                     held_qty = held.qty if held is not None else 0
@@ -231,7 +242,7 @@ class Bot:
             best_drop = -1
             for sym in sorted(state.symbols):
                 hist = self.closes.get(sym, [])
-                if len(hist) >= 11:
+                if len(hist) >= 11 and self.last_seen.get(sym, -100) >= seq - 2:
                     drop = hist[-11] - hist[-1]
                     if drop > best_drop:
                         best_drop = drop
@@ -256,6 +267,7 @@ class Bot:
         for bar in batch["bars"]:
             hist = self.closes.setdefault(bar["symbol"], [])
             hist.append(int(bar["c"]))
+            self.last_seen[bar["symbol"]] = state.seq
             if len(hist) > 400:
                 del hist[: len(hist) - 400]
             held = state.positions.get(bar["symbol"])
