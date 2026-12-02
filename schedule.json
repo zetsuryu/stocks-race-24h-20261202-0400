@@ -1,0 +1,2326 @@
+{
+ "cost_bps_assumed": 20,
+ "dev_first_close": {
+  "NVDAX": 1539885739,
+  "QQQX": 6630703016,
+  "SPYX": 7406122716,
+  "TSLAX": 4128742838
+ },
+ "dev_first_t": 1796097660000,
+ "lot_usd": 25,
+ "max_lots": 8,
+ "orders": {
+  "1796098800000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796098860000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796098920000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796098980000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099040000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099100000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099160000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099220000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099520000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099640000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099700000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099760000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796099820000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796100120000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796100180000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796100240000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796107140000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107200000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107260000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107320000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107380000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107440000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107560000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796107620000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107680000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796107740000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796107800000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796107860000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796107920000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796107980000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796108040000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796108100000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796109780000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796109840000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796109900000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796110560000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110620000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110680000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110740000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110800000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110860000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110920000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796110980000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796118000000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796118060000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796118960000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119020000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119500000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119560000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119620000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119680000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119740000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796119800000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796120040000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796120460000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796120880000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796120940000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796121000000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796121060000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125020000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125080000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125140000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125200000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125260000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125320000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125440000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125500000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796125560000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125620000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125680000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125740000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125800000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125860000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125920000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796125980000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796126580000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796126640000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796126700000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796126760000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796126820000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796126880000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796127960000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128020000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128080000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128140000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128620000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128680000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128740000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796128920000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796130780000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796130840000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796130900000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796130960000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796131020000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796131080000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796131380000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796131440000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796131560000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796131620000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796132460000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796132520000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796133000000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796133060000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796133840000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796133900000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796133960000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796134020000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796134080000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796134140000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796135220000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796135280000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796135340000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796135520000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796135580000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796135640000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796135760000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796135820000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796135880000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796135940000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796136000000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796136060000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796136120000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796136180000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796136240000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796136360000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796136540000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796136600000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796136660000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796136720000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796136840000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796136900000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796136960000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137020000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137080000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796137140000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137200000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796137260000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137320000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796137380000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137440000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796137500000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796138040000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796138100000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796138160000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796138220000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796138280000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796138340000": [
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796138400000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796138460000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796138520000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796138580000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796138640000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796138700000": [
+   {
+    "qty": 3771584,
+    "side": "buy",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "buy",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796139000000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796139060000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796139300000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796139960000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140020000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140080000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140260000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140440000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140500000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140620000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140680000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796140740000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796141100000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796141220000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796141280000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796141340000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796141460000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796142660000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796142720000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796143020000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796143080000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796143140000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796143560000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796143620000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796144100000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144160000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144220000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144280000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144340000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144400000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144580000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796144700000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796144760000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796145840000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796146440000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796146500000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796147040000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796147520000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150460000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150520000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150580000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150640000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150700000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150760000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796150820000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796151000000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796153940000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154180000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154240000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154300000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154360000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154420000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154480000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796154540000": [
+   {
+    "qty": 6055250,
+    "side": "buy",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796157180000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157240000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157300000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157360000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157420000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157480000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157540000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796157600000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796158080000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158140000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158200000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158260000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796158320000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   }
+  ],
+  "1796158380000": [
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158800000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158860000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158920000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796158980000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   },
+   {
+    "qty": 6055250,
+    "side": "sell",
+    "symbol": "TSLAX"
+   }
+  ],
+  "1796159040000": [
+   {
+    "qty": 3771584,
+    "side": "sell",
+    "symbol": "QQQX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159100000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159160000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159460000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796159520000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796159640000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   },
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159700000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159760000": [
+   {
+    "qty": 3375585,
+    "side": "sell",
+    "symbol": "SPYX"
+   }
+  ],
+  "1796159880000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796159940000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796160000000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796160060000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796160120000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796160960000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161140000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161200000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161260000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161320000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161440000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161560000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796161620000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796164920000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796164980000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165040000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165100000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165160000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165220000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165280000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796165340000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796167740000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796167860000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796167920000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796167980000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168040000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168100000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168700000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168760000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168820000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168880000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796168940000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796169000000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173320000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173380000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173440000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173500000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173560000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173680000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173740000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796173800000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796175300000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796175360000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796177340000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796177400000": [
+   {
+    "qty": 16245633,
+    "side": "sell",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796181420000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796181480000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796181540000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796182560000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796182740000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796182800000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796182860000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ],
+  "1796183160000": [
+   {
+    "qty": 16245633,
+    "side": "buy",
+    "symbol": "NVDAX"
+   }
+  ]
+ }
+}
